@@ -14,7 +14,8 @@
     "pr": "Co-authored-by: Claude Code (TechTown)"
   },
   "managedMcpServers": {
-    "meetown": { "type": "http", "url": "https://mcp.meetown.techtown.fr/mcp" }
+    "meetown": { "type": "http", "url": "https://mcp.meetown.techtown.fr/mcp" },
+    "timesquare": { "type": "http", "url": "https://mcp.timesquare.techtown.fr/mcp" }
   },
   "extraKnownMarketplaces": {
     "techtown-marketplace": {
